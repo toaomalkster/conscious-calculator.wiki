@@ -141,7 +141,7 @@ _TBD: try focussing on A-Cs only first, and then later do another theory for P-C
 First an axiomatic baseline must be established. The author is unable to think of any rational way in which they may consciously experience something and yet be unable to subsequently think about that experience and to know that they are thinking about that experience. Indeed, this is consistent with the _transitivity principle_ of Rosenthal (1997). Thus, it would seem that being able to knowingly think about our conscious experiences is a fundamental component of consciousness. The following claims are derived from this statement without further proof:
 
 Claim 1:
-* All conscious experience is subsequently available for further thought.
+* All conscious experience is subsequently available for further thought.    <-- all P-Cs enters A-Cs.
 
 Claim 2:
 * For all thought about conscious experience, the individual can identify that thought as being their own.
